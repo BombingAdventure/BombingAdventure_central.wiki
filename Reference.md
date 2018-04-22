@@ -1,0 +1,1 @@
+http://forum.cocos.com/t/ios/34568
